@@ -36,8 +36,8 @@ After the first visit, the board also opens offline and can be installed to the 
 Saha Planı is built with HTML, CSS, and vanilla JavaScript. It runs on any static file server without a build step or backend. To start it using Node.js and npm:
 
 ```bash
-git clone https://github.com/berksemerci/sahaplani.online.git
-cd sahaplani.online
+git clone https://github.com/berksemerci/saha-plani.git
+cd saha-plani
 npx serve .
 ```
 
